@@ -119,6 +119,7 @@ write.csv(
 # 12. Define common immune marker genes
 marker_genes <- c(
   "CD3D", "CD3E", "TRAC",       # T cells
+  "CD8A",                        # Cytotoxic T cells (revision 1)
   "MS4A1", "CD79A",            # B cells
   "NKG7", "GNLY",              # NK cells
   "LYZ", "LST1",               # Myeloid cells
